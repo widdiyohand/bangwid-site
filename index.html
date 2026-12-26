@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bangwid · Jasa Website & Landing Page untuk UMKM</title>
+<meta name="description" content="Jasa pembuatan website dan landing page untuk UMKM dan bisnis oleh Bangwid (Widdi Yohand). Landing page mulai Rp750.000, rapi di HP, dan langsung terhubung ke WhatsApp.">
+<meta name="theme-color" content="#04202B">
+<!-- Domain: sementara pakai alamat Cloudflare. Ganti https://bangwid.pages.dev di 4 baris di bawah ini kalau alamatmu berbeda atau sudah punya domain sendiri. -->
+<link rel="canonical" href="https://bangwid.pages.dev/">
+<meta property="og:url" content="https://bangwid.pages.dev/">
+<meta property="og:image" content="https://bangwid.pages.dev/assets/og-bangwid.jpg">
+<meta name="twitter:image" content="https://bangwid.pages.dev/assets/og-bangwid.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Bangwid">
+<meta property="og:title" content="Bangwid · Jasa Website & Landing Page untuk UMKM">
+<meta property="og:description" content="Website dan landing page yang siap kamu bagikan ke calon pelanggan. Landing page mulai Rp750.000.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bangwid, jasa website dan landing page untuk UMKM dan bisnis">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@1,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#04202B; --bg:#0B3240; --alt:#072A36; --card:#12404F; --card2:#0E3644;
+  --cream:#EDF3DE; --aqua:#9FD6DC; --muted:#B8CDD3; --soft:#CFDDDF; --ink2:#36515A;
+  --line:rgba(237,243,222,.14); --line2:rgba(237,243,222,.35);
+  --display:'Bricolage Grotesque',system-ui,sans-serif; --serif:'Instrument Serif',Georgia,serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:100px}
+@media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:Inter,system-ui,sans-serif;line-height:1.5}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--aqua)} a:hover{color:var(--cream)}
+:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.wrap{max-width:1160px;margin:0 auto}
+.wm{font-family:var(--mono);font-style:italic;font-weight:800;background:linear-gradient(90deg,var(--cream),#8FD0D6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{margin:0 0 8px;font-size:14px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--aqua)}
+.h2{margin:0 0 36px;font-family:var(--display);font-weight:800;font-size:clamp(34px,5vw,48px);line-height:1.1}
+.accent{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--aqua)}
+.section{padding:80px 20px}
+.section-alt{background:linear-gradient(135deg,#123F4F 0%,var(--alt) 55%,#031C25 100%)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 26px;border-radius:999px;font-weight:600;font-size:17px;text-decoration:none;text-align:center}
+.btn-cream{background:var(--cream);color:var(--deep)} .btn-cream:hover{background:#fff;color:var(--deep)}
+.btn-outline{border:1.5px solid var(--cream);color:var(--cream)} .btn-outline:hover{background:rgba(237,243,222,.1);color:var(--cream)}
+.btn-dark{background:var(--deep);color:var(--cream)} .btn-dark:hover{background:#000;color:var(--cream)}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:8px 15px;border-radius:999px;border:1.5px solid var(--line2);color:var(--cream);text-decoration:none;font-size:15px;font-weight:500}
+.chip:hover{background:rgba(237,243,222,.08);color:var(--cream)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:10;padding:14px 20px}
+.site-header .bar{max-width:1160px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(4,32,43,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(237,243,222,.16);border-radius:999px;padding:8px 8px 8px 16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cream);min-height:44px}
+.logo-mark{width:34px;height:34px;border-radius:50%;background:var(--cream);color:var(--deep);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-style:italic;font-weight:800;font-size:14px}
+.logo .wm{font-size:18px;letter-spacing:1px}
+.site-nav{display:flex;gap:4px;font-size:15px;font-weight:500}
+.site-nav a{padding:10px 14px;color:var(--cream);text-decoration:none;border-radius:999px}
+.site-nav a:hover{background:rgba(237,243,222,.08)}
+.site-header .btn{min-height:44px;padding:10px 20px;font-size:15px}
+@media (max-width:760px){.site-nav{display:none}}
+
+/* Hero bento */
+.hero{padding:28px 20px 80px;background-image:radial-gradient(rgba(237,243,222,.10) 1.2px,transparent 1.2px),radial-gradient(ellipse at 8% 0%,#5F8C9C 0%,#2C6075 24%,#164A5C 52%,var(--bg) 90%);background-size:28px 28px,100% 100%}
+.bento{display:flex;flex-wrap:wrap;gap:20px}
+.tile{border-radius:28px;border:1px solid rgba(237,243,222,.16);box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.tile-main{flex:2 1 600px;min-width:0;background:linear-gradient(135deg,rgba(30,84,104,.92) 0%,rgba(11,50,64,.94) 100%);padding:44px 40px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.pill{align-self:flex-start;font-size:13px;font-weight:600;color:var(--deep);background:var(--aqua);padding:6px 14px;border-radius:999px}
+.tile-main h1{margin:0;font-size:clamp(56px,8vw,104px);line-height:1;letter-spacing:3px}
+.tagline{margin:0;font-family:var(--display);font-weight:600;font-size:clamp(21px,2.4vw,26px);line-height:1.3;max-width:560px}
+.lead{margin:0;max-width:560px;font-size:18px;line-height:1.6;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.side{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.tile-photo{position:relative;height:330px;overflow:hidden;background:#0A3FB0}
+.tile-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.photo-card{position:absolute;left:14px;right:14px;bottom:14px;background:var(--cream);border-radius:18px;padding:12px 16px;color:var(--deep)}
+.photo-card p{margin:0}
+.photo-card .name{font-family:var(--display);font-weight:800;font-size:18px}
+.photo-card .title{margin-top:2px;font-size:13px;color:var(--ink2)}
+.mini{display:flex;flex-wrap:wrap;gap:20px}
+.tile-mini{flex:1 1 150px;display:block;border-radius:24px;padding:20px;text-decoration:none;color:var(--deep);box-shadow:0 18px 40px rgba(0,0,0,.22)}
+.tile-mini:hover{color:var(--deep);transform:translateY(-2px)}
+@media (prefers-reduced-motion: no-preference){.tile-mini{transition:transform .15s ease}}
+.tile-price{background:var(--cream)} .tile-karya{background:var(--aqua)}
+.tile-mini .label{display:block;font-size:14px;font-weight:700}
+.tile-mini s{display:block;margin-top:6px;font-size:14px;color:var(--ink2)}
+.tile-mini .big{display:block;font-family:var(--display);font-weight:800;font-size:30px;line-height:1.1}
+.tile-karya .big{font-size:46px;line-height:1}
+.badge{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;color:var(--cream);background:var(--deep);padding:3px 10px;border-radius:999px}
+.tile-mini .more{display:block;margin-top:8px;font-size:14px;font-weight:600;text-decoration:underline}
+.tile-chips{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;background:rgba(4,32,43,.45);box-shadow:none;border-radius:22px;padding:14px 18px}
+.tile-chips .k{font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--aqua);margin-right:4px}
+@media (max-width:560px){.tile-main{padding:32px 22px}.hero{padding-top:12px}}
+
+/* Paket */
+.cards{display:flex;flex-wrap:wrap;gap:20px}
+.card{flex:1 1 300px;background:var(--card);border:1px solid rgba(237,243,222,.12);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.card h3{margin:0;font-family:var(--display);font-size:24px}
+.card p{margin:0}
+.card .desc{color:var(--muted);line-height:1.6}
+.was{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:16px;color:var(--muted);margin-top:6px!important}
+.price{font-family:var(--display);font-weight:800;font-size:34px;line-height:1.15}
+.save{font-size:12px;font-weight:700;color:var(--deep);background:var(--aqua);padding:3px 10px;border-radius:999px}
+.card .btn{margin-top:auto;font-size:16px}
+.card-featured{background:var(--cream);color:var(--deep);border-color:transparent}
+.card-featured .desc,.card-featured .was{color:var(--ink2)}
+.card-featured .save{color:var(--cream);background:var(--deep)}
+.card-featured :focus-visible{outline-color:var(--deep)}
+.addon{margin:24px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:16px 22px;border:1.5px dashed rgba(237,243,222,.3);border-radius:18px;font-size:16px;color:var(--soft)}
+.addon strong{color:var(--cream);font-weight:600}
+
+/* Portofolio slideshow */
+[hidden]{display:none!important}
+.ss-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:32px}
+.ss-head .h2{margin:0}
+.ss-arrows{display:flex;gap:10px}
+.navbtn{width:52px;height:52px;border-radius:50%;border:1.5px solid rgba(237,243,222,.5);background:transparent;color:var(--cream);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.navbtn:hover{background:var(--cream);color:var(--deep)}
+.ss-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:28px;overscroll-behavior-x:contain;scrollbar-width:thin}
+.is-ready .ss-track{scrollbar-width:none}
+.is-ready .ss-track::-webkit-scrollbar{display:none}
+.ss-slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always}
+.ss-card{height:100%;display:flex;flex-wrap:wrap;gap:36px;align-items:center;background:linear-gradient(135deg,#1C4D5F 0%,#0F3846 60%,#082D3A 100%);border:1px solid rgba(237,243,222,.14);border-radius:28px;padding:32px}
+.browser{flex:1.4 1 420px;min-width:0;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.browser .bar{height:30px;background:#E3EAE6;display:flex;align-items:center;gap:6px;padding:0 12px}
+.dot{flex:none;width:10px;height:10px;border-radius:50%}
+.url{margin-left:10px;min-width:0;font-size:12px;color:var(--ink2);background:#fff;border-radius:999px;padding:3px 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.browser img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.ss-info{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.ss-num{margin:0;font-size:16px}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;color:var(--deep);background:var(--aqua);padding:5px 12px;border-radius:999px}
+.tag-cream{background:var(--cream)}
+.ss-info h3{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(26px,3vw,34px);line-height:1.1}
+.ss-info .loc{margin:0;font-size:16px;color:var(--muted)}
+.ss-info ul{margin:0;padding-left:18px;font-size:16px;line-height:1.75;color:var(--soft)}
+.ss-info .btn{align-self:flex-start;margin-top:6px;font-size:16px}
+.ss-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:20px}
+.thumbs{display:flex;flex-wrap:wrap;gap:12px}
+.thumb{display:flex;align-items:center;gap:12px;min-height:44px;padding:8px 16px 8px 8px;border-radius:16px;background:rgba(4,32,43,.55);border:2px solid rgba(237,243,222,.16);color:var(--cream);font:inherit;font-size:15px;font-weight:600;cursor:pointer;opacity:.75}
+.thumb[aria-current="true"]{border-color:var(--cream);opacity:1}
+.thumb img{width:72px;height:45px;object-fit:cover;object-position:top;border-radius:8px}
+.toggle{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line2);background:transparent;color:var(--cream);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.toggle .ic-play{display:none}
+.toggle.is-paused .ic-play{display:inline}
+.toggle.is-paused .ic-pause{display:none}
+@media (max-width:560px){.ss-card{padding:18px;gap:20px}.browser{flex-basis:100%}}
+
+/* Cara kerja */
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:20px}
+.steps li{flex:1 1 200px;background:var(--card);border:1px solid rgba(237,243,222,.12);border-radius:24px;padding:24px}
+.steps .num{margin:0 0 12px;font-size:28px}
+.steps h3{margin:0 0 8px;font-family:var(--display);font-size:21px}
+.steps p{margin:0;color:var(--muted);line-height:1.6}
+
+/* Tentang */
+.about{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.about img{flex:0 1 380px;min-width:0;width:100%;max-width:380px;aspect-ratio:4/5;object-fit:cover;border-radius:28px}
+.about .text{flex:1 1 420px;display:flex;flex-direction:column;gap:16px}
+.about .text p{margin:0;font-size:18px;line-height:1.7;color:var(--soft)}
+.about .h2{margin:0}
+.socials{display:flex;flex-wrap:wrap;gap:10px}
+
+/* FAQ */
+.faq-list{display:flex;flex-wrap:wrap;gap:16px}
+.faq-item{flex:1 1 420px;background:var(--card2);border:1px solid rgba(237,243,222,.12);border-radius:20px;padding:22px 24px}
+.faq-item h3{margin:0 0 8px;font-size:18px}
+.faq-item p{margin:0;color:var(--muted);line-height:1.6}
+
+/* Footer */
+.site-footer{position:relative;overflow:hidden;background:radial-gradient(ellipse at 0% 0%,#0E3A49 0%,#021820 60%);padding:80px 20px 0}
+.site-footer .cols{display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between}
+.site-footer .cta{flex:1 1 420px;display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+.site-footer .cta h2{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(32px,4.5vw,44px);line-height:1.1}
+.site-footer .contacts{flex:0 1 380px;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:16px}
+.site-footer .contacts a{color:var(--cream);display:inline-block;padding:6px 0}
+.site-footer .copy{margin:48px auto 0;font-size:14px;color:#A9C2C9}
+.watermark{margin:8px 0 0;padding-bottom:6px;text-align:center;font-family:var(--mono);font-style:italic;font-weight:800;font-size:clamp(72px,17vw,230px);line-height:1;letter-spacing:6px;color:rgba(237,243,222,.07);user-select:none}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="Bangwid, kembali ke atas">
+      <span class="logo-mark" aria-hidden="true">BW</span>
+      <span class="wm" aria-hidden="true">BANGWID</span>
+    </a>
+    <nav class="site-nav" aria-label="Menu utama">
+      <a href="#layanan">Layanan</a>
+      <a href="#portofolio">Portofolio</a>
+      <a href="#cara-kerja">Cara kerja</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-cream" href="https://wa.me/6285888883091?text=Halo%20Bangwid%2C%20saya%20mau%20konsultasi%20bikin%20website.">Chat WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<section id="top" class="hero">
+  <div class="wrap bento">
+    <div class="tile tile-main">
+      <span class="pill">Jasa website &amp; landing page · UMKM dan umum</span>
+      <h1 class="wm">BANGWID</h1>
+      <p class="tagline">Website dan landing page yang siap kamu bagikan ke calon pelanggan.</p>
+      <p class="lead">Saya Widdi Yohand, biasa dipanggil Bangwid. Saya bikin website untuk UMKM dan bisnis: dari desain, isi, tombol WhatsApp, sampai online.</p>
+      <div class="actions">
+        <a class="btn btn-cream" href="https://wa.me/6285888883091?text=Halo%20Bangwid%2C%20saya%20mau%20konsultasi%20bikin%20website.">Konsultasi via WhatsApp</a>
+        <a class="btn btn-outline" href="#portofolio">Lihat portofolio</a>
+      </div>
+    </div>
+    <div class="side">
+      <div class="tile tile-photo">
+        <img src="assets/bangwid-profil.webp" width="900" height="1140" alt="Widdi Yohand (Bangwid) berjas hitam, duduk di kursi bar di depan latar biru" fetchpriority="high">
+        <div class="photo-card">
+          <p class="name">Halo, saya Bangwid</p>
+          <p class="title">Widiyo Handono, S.Kom, A.Pr.Par.</p>
+        </div>
+      </div>
+      <div class="mini">
+        <a class="tile-mini tile-price" href="#layanan">
+          <span class="label">Landing page</span>
+          <s><span class="sr-only">Harga normal </span>Rp1.500.000</s>
+          <span class="big"><span class="sr-only">Harga promo </span>Rp750.000</span>
+          <span class="badge">Hemat 50%</span>
+        </a>
+        <a class="tile-mini tile-karya" href="#portofolio">
+          <span class="big">3</span>
+          <span class="label" style="margin-top:6px">karya sudah online</span>
+          <span class="more">Lihat portofolio ↓</span>
+        </a>
+      </div>
+    </div>
+    <div class="tile tile-chips">
+      <span class="k">Bisa dibantu</span>
+      <a class="chip" href="#layanan">Landing page UMKM</a>
+      <a class="chip" href="#layanan">Company profile</a>
+      <a class="chip" href="#layanan">Portal berita &amp; panel admin</a>
+      <a class="chip" href="#cara-kerja">Cara kerja</a>
+      <a class="chip" href="#kontak">Kontak</a>
+    </div>
+  </div>
+</section>
+
+<section id="layanan" class="section">
+  <div class="wrap">
+    <p class="eyebrow">Layanan &amp; paket</p>
+    <h2 class="h2">Pilih yang <span class="accent">pas</span> untuk bisnismu.</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Landing page</h3>
+        <p class="desc">Satu halaman untuk promosi satu jasa atau produk, dengan tombol WhatsApp di setiap bagian.</p>
+        <p class="was"><s><span class="sr-only">Harga normal </span>Rp1.500.000</s><span class="save">Hemat 50%</span></p>
+        <p class="price"><span class="sr-only">Harga promo </span>Rp750.000</p>
+        <a class="btn btn-outline" href="https://wa.me/6285888883091?text=Halo%20Bangwid%2C%20saya%20mau%20tanya%20paket%20landing%20page.">Tanya paket ini</a>
+      </article>
+      <article class="card card-featured">
+        <h3>Website company profile</h3>
+        <p class="desc">Tentang usaha, layanan, daftar proyek, galeri foto, FAQ, dan kontak dalam satu website yang rapi di HP.</p>
+        <p class="was"><s><span class="sr-only">Harga normal </span>Rp3.500.000</s><span class="save">Hemat Rp1 juta</span></p>
+        <p class="price"><span class="sr-only">Harga promo </span>Rp2.500.000</p>
+        <a class="btn btn-dark" href="https://wa.me/6285888883091?text=Halo%20Bangwid%2C%20saya%20mau%20tanya%20paket%20company%20profile.">Tanya paket ini</a>
+      </article>
+      <article class="card">
+        <h3>Website custom</h3>
+        <p class="desc">Portal berita, katalog, atau fitur khusus dengan panel admin supaya kamu bisa update isinya sendiri.</p>
+        <p class="was">mulai</p>
+        <p class="price">Rp5.000.000</p>
+        <a class="btn btn-outline" href="https://wa.me/6285888883091?text=Halo%20Bangwid%2C%20saya%20mau%20tanya%20website%20custom.">Tanya paket ini</a>
+      </article>
+    </div>
+    <p class="addon">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9FD6DC" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+      <strong>Tambahan fitur di luar paket</strong>
+      <span>Rp300.000 per fitur</span>
+    </p>
+  </div>
+</section>
+
+<section id="portofolio" class="section section-alt" aria-roledescription="carousel" aria-label="Portofolio Bangwid" data-slideshow>
+  <div class="wrap">
+    <div class="ss-head">
+      <div>
+        <p class="eyebrow">Portofolio</p>
+        <h2 class="h2">Karya yang <span class="accent">sudah online.</span></h2>
+      </div>
+      <div class="ss-arrows" data-controls hidden>
+        <button type="button" class="navbtn" data-prev aria-label="Karya sebelumnya"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button type="button" class="navbtn" data-next aria-label="Karya berikutnya"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+    </div>
+
+    <div class="ss-track" data-track>
+      <div class="ss-slide" data-slide data-name="CV. Pratama Grouting" role="group" aria-roledescription="slide" aria-label="1 dari 3">
+        <div class="ss-card">
+          <div class="browser">
+            <div class="bar" aria-hidden="true"><span class="dot" style="background:#F26B5B"></span><span class="dot" style="background:#F5C04A"></span><span class="dot" style="background:#5CC46C"></span><span class="url">pratama-grouting.pages.dev</span></div>
+            <img src="assets/karya-pratama.webp" width="1024" height="760" alt="Tampilan halaman depan website CV. Pratama Grouting">
+          </div>
+          <div class="ss-info">
+            <p class="ss-num wm">01 / 03</p>
+            <span class="tag">Landing page · Kontraktor</span>
+            <h3>CV. Pratama Grouting</h3>
+            <p class="loc">Waterproofing &amp; injeksi beton, Jakarta Barat</p>
+            <ul>
+              <li>Banner slider dan tombol WhatsApp melayang</li>
+              <li>12 proyek referensi dan galeri lapangan</li>
+              <li>Legalitas, sertifikat, dan struktur tim</li>
+            </ul>
+            <a class="btn btn-cream" href="https://pratama-grouting.pages.dev/">Lihat website live ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="ss-slide" data-slide data-name="Jati Karya Konstruksi" role="group" aria-roledescription="slide" aria-label="2 dari 3">
+        <div class="ss-card">
+          <div class="browser">
+            <div class="bar" aria-hidden="true"><span class="dot" style="background:#F26B5B"></span><span class="dot" style="background:#F5C04A"></span><span class="dot" style="background:#5CC46C"></span><span class="url">jatikaryakonstruksi.netlify.app</span></div>
+            <img src="assets/karya-jatikarya.webp" width="1024" height="760" loading="lazy" alt="Tampilan halaman depan website Jati Karya Konstruksi">
+          </div>
+          <div class="ss-info">
+            <p class="ss-num wm">02 / 03</p>
+            <span class="tag">Landing page · Kontraktor</span>
+            <h3>Jati Karya Konstruksi</h3>
+            <p class="loc">Kontraktor struktur, baja &amp; sipil, Jakarta Selatan</p>
+            <ul>
+              <li>8 layanan, masing-masing langsung ke WhatsApp</li>
+              <li>Galeri 6 proyek dengan lokasi</li>
+              <li>Wilayah kerja, proses kerja, dan FAQ</li>
+            </ul>
+            <a class="btn btn-cream" href="https://jatikaryakonstruksi.netlify.app/">Lihat website live ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="ss-slide" data-slide data-name="OB-DPR" role="group" aria-roledescription="slide" aria-label="3 dari 3">
+        <div class="ss-card">
+          <div class="browser">
+            <div class="bar" aria-hidden="true"><span class="dot" style="background:#F26B5B"></span><span class="dot" style="background:#F5C04A"></span><span class="dot" style="background:#5CC46C"></span><span class="url">ob-dpr-official-portaljs.ai.studio</span></div>
+            <img src="assets/karya-obdpr.webp" width="1024" height="760" loading="lazy" alt="Tampilan halaman depan portal OB-DPR">
+          </div>
+          <div class="ss-info">
+            <p class="ss-num wm">03 / 03</p>
+            <span class="tag tag-cream">Website custom · Media</span>
+            <h3>OB-DPR</h3>
+            <p class="loc">Portal media komunitas, Jakarta Selatan</p>
+            <ul>
+              <li>Feed berita dengan filter kategori dan pencarian</li>
+              <li>Panel admin redaksi untuk menerbitkan berita</li>
+              <li>Studio pembuat banner SVG di browser</li>
+            </ul>
+            <a class="btn btn-cream" href="https://ob-dpr-official-portaljs.ai.studio/">Lihat website live ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ss-foot" data-controls hidden>
+      <div class="thumbs">
+        <button type="button" class="thumb" data-thumb="0" aria-label="Tampilkan CV. Pratama Grouting"><img src="assets/karya-pratama.webp" width="1024" height="760" alt="">Pratama Grouting</button>
+        <button type="button" class="thumb" data-thumb="1" aria-label="Tampilkan Jati Karya Konstruksi"><img src="assets/karya-jatikarya.webp" width="1024" height="760" alt="">Jati Karya Konstruksi</button>
+        <button type="button" class="thumb" data-thumb="2" aria-label="Tampilkan OB-DPR"><img src="assets/karya-obdpr.webp" width="1024" height="760" alt="">OB-DPR</button>
+      </div>
+      <button type="button" class="toggle" data-toggle aria-label="Jeda pergantian slide otomatis">
+        <svg class="ic-pause" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 5v14M15 5v14"/></svg>
+        <svg class="ic-play" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+        <span data-toggle-text>Jeda</span>
+      </button>
+    </div>
+    <p class="sr-only" data-status aria-live="off"></p>
+  </div>
+</section>
+
+<section id="cara-kerja" class="section">
+  <div class="wrap">
+    <p class="eyebrow">Cara kerja</p>
+    <h2 class="h2">Dari chat sampai <span class="accent">online.</span></h2>
+    <ol class="steps">
+      <li><p class="num wm">01</p><h3>Ngobrol dulu</h3><p>Ceritakan usahamu dan siapa pelanggannya lewat WhatsApp.</p></li>
+      <li><p class="num wm">02</p><h3>Susun isi &amp; desain</h3><p>Saya siapkan susunan halaman, teks, dan tampilannya.</p></li>
+      <li><p class="num wm">03</p><h3>Cek &amp; revisi</h3><p>Kamu coba langsung dari HP, lalu kita rapikan bersama.</p></li>
+      <li><p class="num wm">04</p><h3>Online</h3><p>Website tayang dan siap kamu bagikan ke calon pelanggan.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="tentang" class="section section-alt">
+  <div class="wrap about">
+    <img src="assets/bangwid-profil.webp" width="900" height="1140" loading="lazy" alt="Widdi Yohand (Bangwid) berjas hitam dan turtleneck, duduk di kursi bar di depan latar biru">
+    <div class="text">
+      <p class="eyebrow">Tentang</p>
+      <h2 class="h2">Halo, saya <span class="accent">Bangwid.</span></h2>
+      <p>Nama lengkap saya Widiyo Handono, S.Kom, A.Pr.Par., dikenal juga sebagai Widdi Yohand. Saya membantu UMKM dan bisnis punya website yang rapi, enak dibuka di HP, dan memudahkan pelanggan menghubungi mereka.</p>
+      <div class="socials">
+        <a class="chip" href="https://instagram.com/yohandilia_creator">Instagram @yohandilia_creator</a>
+        <a class="chip" href="https://www.tiktok.com/@yohandilia_creator">TikTok @yohandilia_creator</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="wrap">
+    <p class="eyebrow">FAQ</p>
+    <h2 class="h2">Yang sering <span class="accent">ditanyakan.</span></h2>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Berapa lama website selesai?</h3><p>Landing page sekitar 3–5 hari kerja, company profile 7–10 hari kerja, dan website custom sesuai jadwal yang disepakati. Waktu dihitung sejak materi darimu lengkap.</p></div>
+      <div class="faq-item"><h3>Apa saja yang perlu saya siapkan?</h3><p>Logo (kalau ada), foto usaha atau produk, penjelasan singkat tentang usahamu, daftar layanan atau harga, dan nomor WhatsApp. Belum punya teksnya? Saya bantu susun dari hasil ngobrol.</p></div>
+      <div class="faq-item"><h3>Apakah sudah termasuk domain dan hosting?</h3><p>Sudah. Paket landing page dan company profile termasuk domain .com atau .id untuk tahun pertama, dan hostingnya gratis tanpa biaya bulanan. Mulai tahun kedua, kamu cukup bayar perpanjangan domain.</p></div>
+      <div class="faq-item"><h3>Berapa kali boleh revisi?</h3><p>Dua kali revisi gratis di setiap paket. Perubahan di luar kesepakatan awal dihitung sebagai tambahan fitur, Rp300.000.</p></div>
+      <div class="faq-item"><h3>Bagaimana sistem pembayarannya?</h3><p>DP 50% saat mulai, lalu pelunasan 50% setelah kamu setuju dengan hasilnya, sebelum website online.</p></div>
+      <div class="faq-item"><h3>Kalau nanti mau ganti isi atau harga?</h3><p>Perubahan ringan seperti ganti teks, foto, atau harga gratis selama 30 hari setelah website online. Setelah itu Rp300.000 per perubahan atau fitur.</p></div>
+      <div class="faq-item"><h3>Apakah website saya bisa ditemukan di Google?</h3><p>Bisa ditemukan dengan mencari nama usahamu. Optimasi supaya muncul di urutan atas untuk kata kunci tertentu (SEO lanjutan) tidak termasuk paket.</p></div>
+      <div class="faq-item"><h3>Bagaimana cara mulai?</h3><p>Klik tombol WhatsApp, ceritakan usahamu, dan kita bahas bentuk website yang paling pas.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="kontak" class="site-footer">
+  <div class="wrap cols">
+    <div class="cta">
+      <h2>Siap punya website <span class="accent">sendiri?</span></h2>
+      <a class="btn btn-cream" href="https://wa.me/6285888883091?text=Halo%20Bangwid%2C%20saya%20mau%20konsultasi%20bikin%20website.">Chat 0858-8888-3091</a>
+    </div>
+    <ul class="contacts">
+      <li><a href="mailto:widdiyohand91@gmail.com">widdiyohand91@gmail.com</a></li>
+      <li><a href="https://instagram.com/yohandilia_creator">Instagram: yohandilia_creator</a></li>
+      <li><a href="https://www.tiktok.com/@yohandilia_creator">TikTok: yohandilia_creator</a></li>
+      <li>Facebook: Widdi Yohand Handono</li>
+      <li>Discord: widdiyohand91</li>
+    </ul>
+  </div>
+  <p class="wrap copy">© 2026 Bangwid</p>
+  <p class="watermark" aria-hidden="true">BANGWID</p>
+</footer>
+
+<script>
+(function () {
+  function initSlideshow(root) {
+    var track = root.querySelector('[data-track]');
+    var slides = Array.prototype.slice.call(root.querySelectorAll('[data-slide]'));
+    var thumbs = Array.prototype.slice.call(root.querySelectorAll('[data-thumb]'));
+    var toggle = root.querySelector('[data-toggle]');
+    var toggleText = root.querySelector('[data-toggle-text]');
+    var status = root.querySelector('[data-status]');
+    var n = slides.length, i = 0, timer = null, hover = false, focusInside = false, userPlaying = null, target = null;
+    var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+
+    function isPlaying() { return userPlaying === null ? !mq.matches : userPlaying; }
+
+    function render() {
+      slides.forEach(function (slide, k) {
+        var on = k === i;
+        slide.setAttribute('aria-hidden', on ? 'false' : 'true');
+        slide.querySelectorAll('a, button').forEach(function (el) { el.tabIndex = on ? 0 : -1; });
+      });
+      thumbs.forEach(function (t, k) { t.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+      var playing = isPlaying();
+      toggleText.textContent = playing ? 'Jeda' : 'Putar otomatis';
+      toggle.setAttribute('aria-label', playing ? 'Jeda pergantian slide otomatis' : 'Putar pergantian slide otomatis');
+      toggle.classList.toggle('is-paused', !playing);
+      status.textContent = 'Karya ' + (i + 1) + ' dari ' + n + ': ' + slides[i].getAttribute('data-name');
+    }
+
+    function sync() {
+      clearInterval(timer);
+      timer = null;
+      var rotating = isPlaying() && !hover && !focusInside;
+      status.setAttribute('aria-live', rotating ? 'off' : 'polite');
+      if (rotating) {
+        timer = setInterval(function () { go(i + 1); }, 6000);
+      }
+    }
+
+    function go(k) {
+      i = ((k % n) + n) % n;
+      var left = i * track.clientWidth;
+      if (Math.abs(track.scrollLeft - left) < 2) {
+        target = null;
+      } else {
+        target = left;
+        track.scrollTo({ left: left, behavior: mq.matches ? 'auto' : 'smooth' });
+      }
+      render();
+    }
+
+    function userGo(k) { go(k); sync(); }
+
+    track.addEventListener('scroll', function () {
+      if (target !== null) {
+        if (Math.abs(track.scrollLeft - target) < 2) target = null;
+        return;
+      }
+      var k = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+      if (k !== i && k >= 0 && k < n) { i = k; render(); }
+    });
+    track.addEventListener('scrollend', function () { target = null; });
+    ['pointerdown', 'touchstart', 'wheel'].forEach(function (type) {
+      track.addEventListener(type, function () { target = null; }, { passive: true });
+    });
+    track.addEventListener('touchstart', function () {
+      if (isPlaying()) { userPlaying = false; render(); sync(); }
+    }, { passive: true });
+
+    root.querySelector('[data-prev]').addEventListener('click', function () { userGo(i - 1); });
+    root.querySelector('[data-next]').addEventListener('click', function () { userGo(i + 1); });
+    thumbs.forEach(function (t, k) { t.addEventListener('click', function () { userGo(k); }); });
+    toggle.addEventListener('click', function () {
+      userPlaying = !isPlaying();
+      if (userPlaying) { hover = false; focusInside = false; }
+      render();
+      sync();
+    });
+
+    root.addEventListener('mouseenter', function () { hover = true; sync(); });
+    root.addEventListener('mouseleave', function () { hover = false; sync(); });
+    root.addEventListener('focusin', function () { focusInside = true; sync(); });
+    root.addEventListener('focusout', function (e) {
+      if (!root.contains(e.relatedTarget)) { focusInside = false; sync(); }
+    });
+    if (mq.addEventListener) mq.addEventListener('change', function () { render(); sync(); });
+    window.addEventListener('resize', function () { target = null; track.scrollLeft = i * track.clientWidth; });
+
+    root.querySelectorAll('[data-controls]').forEach(function (c) { c.hidden = false; });
+    root.classList.add('is-ready');
+    render();
+    sync();
+
+    return {
+      go: userGo,
+      next: function () { userGo(i + 1); },
+      prev: function () { userGo(i - 1); },
+      setPlaying: function (on) { userPlaying = !!on; render(); sync(); }
+    };
+  }
+
+  window.initSlideshow = initSlideshow;
+  document.querySelectorAll('[data-slideshow]').forEach(initSlideshow);
+})();
+</script>
+
+</body>
+</html>
