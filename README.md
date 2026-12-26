@@ -10,7 +10,8 @@ Alamat website: https://bangwid.pages.dev
 |---|---|
 | `index.html` | Seluruh halaman: teks, tampilan (CSS), dan slideshow (JavaScript) |
 | `assets/` | Gambar yang dipakai halaman: foto profil, screenshot karya, gambar pratinjau link, ikon |
-| `CARA-ONLINE.md` | Panduan upload ke Cloudflare, ganti domain, ubah harga, nomor WA, dan FAQ |
+| `robots.txt`, `sitemap.xml` | Petunjuk untuk Google: halaman mana yang dibaca dan di mana daftar halamannya |
+| `CARA-ONLINE.md` | Panduan online lewat Cloudflare, ganti domain, ubah harga, nomor WA, FAQ, dan Google Search Console |
 | `source/` | Foto asli (JPG) sebelum dikecilkan |
 | `tools/build_assets.py` | Skrip yang membuat isi `assets/` dari `source/` |
 | `tests/` | Tes otomatis untuk isi halaman, slideshow, tampilan HP, dan panduan |

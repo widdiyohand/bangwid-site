@@ -24,10 +24,13 @@ def test_head_meta(soup):
     assert icon is not None and icon["href"] == "assets/favicon.svg"
 
 
-def test_single_h1_is_wordmark(soup):
+def test_single_h1_has_wordmark_and_visible_keywords(soup):
     h1s = soup.find_all("h1")
     assert len(h1s) == 1
-    assert h1s[0].get_text(strip=True) == "BANGWID"
+    assert h1s[0].select_one(".wm").get_text(strip=True) == "BANGWID"
+    text = h1s[0].get_text(" ", strip=True)
+    assert "Jasa website & landing page" in text and "UMKM" in text
+    assert not h1s[0].select(".sr-only"), "keywords must be visible, not hidden"
 
 
 def test_whatsapp_links(soup):

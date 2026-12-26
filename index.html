@@ -6,7 +6,7 @@
 <title>Bangwid · Jasa Website & Landing Page untuk UMKM</title>
 <meta name="description" content="Jasa pembuatan website dan landing page untuk UMKM dan bisnis oleh Bangwid (Widdi Yohand). Landing page mulai Rp750.000, rapi di HP, dan langsung terhubung ke WhatsApp.">
 <meta name="theme-color" content="#04202B">
-<!-- Domain: sementara pakai alamat Cloudflare. Ganti https://bangwid.pages.dev di 4 baris di bawah ini kalau alamatmu berbeda atau sudah punya domain sendiri. -->
+<!-- Domain: sementara pakai alamat Cloudflare. Kalau alamatnya berubah, ganti SEMUA https://bangwid.pages.dev di file ini (di bagian atas dan di data untuk Google), juga di robots.txt dan sitemap.xml. -->
 <link rel="canonical" href="https://bangwid.pages.dev/">
 <meta property="og:url" content="https://bangwid.pages.dev/">
 <meta property="og:image" content="https://bangwid.pages.dev/assets/og-bangwid.jpg">
@@ -23,7 +23,8 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@1,800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@1,800&display=swap" rel="stylesheet"></noscript>
 <style>
 :root{
   --deep:#04202B; --bg:#0B3240; --alt:#072A36; --card:#12404F; --card2:#0E3644;
@@ -73,7 +74,8 @@ a{color:var(--aqua)} a:hover{color:var(--cream)}
 .tile{border-radius:28px;border:1px solid rgba(237,243,222,.16);box-shadow:0 24px 60px rgba(0,0,0,.28)}
 .tile-main{flex:2 1 600px;min-width:0;background:linear-gradient(135deg,rgba(30,84,104,.92) 0%,rgba(11,50,64,.94) 100%);padding:44px 40px;display:flex;flex-direction:column;justify-content:center;gap:18px}
 .pill{align-self:flex-start;font-size:13px;font-weight:600;color:var(--deep);background:var(--aqua);padding:6px 14px;border-radius:999px}
-.tile-main h1{margin:0;font-size:clamp(56px,8vw,104px);line-height:1;letter-spacing:3px}
+.hero-title{margin:0;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.hero-title .wm{font-size:clamp(56px,8vw,104px);line-height:1;letter-spacing:3px}
 .tagline{margin:0;font-family:var(--display);font-weight:600;font-size:clamp(21px,2.4vw,26px);line-height:1.3;max-width:560px}
 .lead{margin:0;max-width:560px;font-size:18px;line-height:1.6;color:var(--muted)}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
@@ -183,6 +185,95 @@ a{color:var(--aqua)} a:hover{color:var(--cream)}
 .site-footer .copy{margin:48px auto 0;font-size:14px;color:#A9C2C9}
 .watermark{margin:8px 0 0;padding-bottom:6px;text-align:center;font-family:var(--mono);font-style:italic;font-weight:800;font-size:clamp(72px,17vw,230px);line-height:1;letter-spacing:6px;color:rgba(237,243,222,.07);user-select:none}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://bangwid.pages.dev/#bangwid",
+   "name": "Bangwid",
+   "url": "https://bangwid.pages.dev/",
+   "description": "Jasa pembuatan website dan landing page untuk UMKM dan bisnis oleh Bangwid (Widdi Yohand). Landing page mulai Rp750.000, rapi di HP, dan langsung terhubung ke WhatsApp.",
+   "image": "https://bangwid.pages.dev/assets/og-bangwid.jpg",
+   "telephone": "+6285888883091",
+   "areaServed": {
+    "@type": "Country",
+    "name": "Indonesia"
+   },
+   "founder": {
+    "@id": "https://bangwid.pages.dev/#widdi"
+   },
+   "sameAs": [
+    "https://instagram.com/yohandilia_creator",
+    "https://www.tiktok.com/@yohandilia_creator"
+   ],
+   "makesOffer": [
+    {
+     "@type": "Offer",
+     "name": "Landing page",
+     "price": "750000",
+     "priceCurrency": "IDR",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Pembuatan landing page untuk UMKM"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "Website company profile",
+     "price": "2500000",
+     "priceCurrency": "IDR",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Pembuatan website company profile"
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "Website custom",
+     "priceSpecification": {
+      "@type": "PriceSpecification",
+      "minPrice": "5000000",
+      "priceCurrency": "IDR"
+     },
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Pembuatan website custom dengan panel admin"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://bangwid.pages.dev/#widdi",
+   "name": "Widiyo Handono",
+   "honorificSuffix": "S.Kom, A.Pr.Par.",
+   "alternateName": [
+    "Widdi Yohand",
+    "Bangwid"
+   ],
+   "jobTitle": "Pembuat website dan landing page",
+   "image": "https://bangwid.pages.dev/assets/bangwid-profil.webp",
+   "url": "https://bangwid.pages.dev/",
+   "sameAs": [
+    "https://instagram.com/yohandilia_creator",
+    "https://www.tiktok.com/@yohandilia_creator"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://bangwid.pages.dev/#website",
+   "name": "Bangwid",
+   "url": "https://bangwid.pages.dev/",
+   "inLanguage": "id",
+   "publisher": {
+    "@id": "https://bangwid.pages.dev/#bangwid"
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -206,8 +297,7 @@ a{color:var(--aqua)} a:hover{color:var(--cream)}
 <section id="top" class="hero">
   <div class="wrap bento">
     <div class="tile tile-main">
-      <span class="pill">Jasa website &amp; landing page · UMKM dan umum</span>
-      <h1 class="wm">BANGWID</h1>
+      <h1 class="hero-title"><span class="pill">Jasa website &amp; landing page · UMKM dan umum</span> <span class="wm">BANGWID</span></h1>
       <p class="tagline">Website dan landing page yang siap kamu bagikan ke calon pelanggan.</p>
       <p class="lead">Saya Widdi Yohand, biasa dipanggil Bangwid. Saya bikin website untuk UMKM dan bisnis: dari desain, isi, tombol WhatsApp, sampai online.</p>
       <div class="actions">

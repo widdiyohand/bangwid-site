@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /source/
+Disallow: /tests/
+Disallow: /tools/
+Disallow: /README.md
+Disallow: /CARA-ONLINE.md
+
+Sitemap: https://bangwid.pages.dev/sitemap.xml
