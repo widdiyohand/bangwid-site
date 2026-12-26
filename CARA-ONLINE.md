@@ -6,7 +6,11 @@ Semua file website ada di repo GitHub `widdiyohand/bangwid-site`. Cloudflare men
 
 Yang benar-benar tampil sebagai website hanya `index.html` dan folder `assets/`. Folder lain (`tests/`, `tools/`, `source/`) adalah alat bantu dan tidak mengubah tampilan.
 
-## Menyambungkan Cloudflare ke GitHub (sekali saja)
+## Menyambungkan Cloudflare ke GitHub (sudah beres)
+
+Langkah ini sudah dilakukan: project Pages `bangwid` di Cloudflare sudah tersambung ke repo `bangwid-site`, dan websitenya online di `https://bangwid.pages.dev`. Langkah di bawah hanya untuk kalau suatu saat project-nya perlu dibuat ulang.
+
+Pastikan memilih tab **Pages**. Kalau lewat jalur Workers, yang terbuat adalah Worker dengan alamat `...workers.dev`, bukan `bangwid.pages.dev`.
 
 1. Masuk ke dashboard Cloudflare, lalu buka halaman **Workers & Pages**.
 2. Pilih **Create application**, buka tab **Pages**, lalu pilih **Import an existing Git repository**.

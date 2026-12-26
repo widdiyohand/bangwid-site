@@ -33,7 +33,7 @@ def test_guide_explains_moving_to_own_domain_later():
 
 def test_guide_connects_cloudflare_to_github():
     body = section("Cloudflare ke GitHub")
-    for needed in ["Import an existing Git repository", "bangwid-site", "`bangwid`", "Build output directory", "main"]:
+    for needed in ["Import an existing Git repository", "bangwid-site", "`bangwid`", "Build output directory", "main", "sudah tersambung", "workers.dev"]:
         assert needed in body, needed
 
 
