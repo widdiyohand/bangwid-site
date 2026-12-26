@@ -15,12 +15,31 @@ AQUA = (159, 214, 220)
 MUTED = (184, 205, 211)
 
 
-def to_webp(src: Path, dest: Path, max_width: int) -> None:
+PHOTO_GLOW = [(0.0, (74, 147, 161)), (0.48, (30, 84, 104)), (1.0, (11, 50, 64))]  # same stops as --photo-bg in index.html
+
+
+def to_webp(src: Path, dest: Path, max_width: int, keep_alpha: bool = False) -> None:
     with Image.open(src) as im:
-        im = ImageOps.exif_transpose(im).convert("RGB")
+        im = ImageOps.exif_transpose(im).convert("RGBA" if keep_alpha else "RGB")
         if im.width > max_width:
             im = im.resize((max_width, round(im.height * max_width / im.width)), Image.LANCZOS)
         im.save(dest, "WEBP", quality=80, method=6)
+
+
+def radial_glow(size, stops, center=(0.5, 0.22), radii=(1.2, 0.85)):
+    """Like CSS radial-gradient(120% 85% at 50% 22%, ...): drawn small, then scaled up."""
+    w, h = 80, 100
+    g = Image.new("RGB", (w, h))
+    px = g.load()
+    for y in range(h):
+        for x in range(w):
+            t = min(1.0, (((x / (w - 1) - center[0]) / radii[0]) ** 2 + ((y / (h - 1) - center[1]) / radii[1]) ** 2) ** 0.5)
+            for (p0, c0), (p1, c1) in zip(stops, stops[1:]):
+                if p0 <= t <= p1:
+                    k = (t - p0) / (p1 - p0)
+                    px[x, y] = tuple(round(a + (b - a) * k) for a, b in zip(c0, c1))
+                    break
+    return g.resize(size, Image.BICUBIC)
 
 
 def diagonal_gradient(size, stops):
@@ -60,11 +79,12 @@ def build_og(dest: Path) -> None:
     W, H = 1200, 630
     og = diagonal_gradient((W, H), [(0.0, (95, 140, 156)), (0.35, (30, 84, 104)), (1.0, (4, 32, 43))]).convert("RGBA")
 
-    # Photo panel on the right, 4:5, rounded, with a cream border.
-    with Image.open(SRC / "bangwid-profil.jpg") as ph:
-        ph = ImageOps.exif_transpose(ph).convert("RGB")
-        pw, phh = 400, 500
-        ph = ImageOps.fit(ph, (pw, phh), Image.LANCZOS, centering=(0.5, 0.25))
+    # Photo panel on the right, 4:5, rounded, with a cream border: the cut-out photo on the site's teal glow.
+    pw, phh = 400, 500
+    with Image.open(SRC / "bangwid-profil-cutout.png") as cut:
+        cut = ImageOps.fit(cut.convert("RGBA"), (pw, phh), Image.LANCZOS, centering=(0.5, 0.25))
+    ph = radial_glow((pw, phh), PHOTO_GLOW).convert("RGBA")
+    ph.alpha_composite(cut)
     mask = Image.new("L", (pw, phh), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, pw - 1, phh - 1), radius=36, fill=255)
     border = Image.new("RGBA", (pw + 12, phh + 12), (0, 0, 0, 0))
@@ -98,7 +118,7 @@ FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
-    to_webp(SRC / "bangwid-profil.jpg", OUT / "bangwid-profil.webp", 900)
+    to_webp(SRC / "bangwid-profil-cutout.png", OUT / "bangwid-profil.webp", 900, keep_alpha=True)
     for name in ("karya-pratama", "karya-jatikarya", "karya-obdpr"):
         to_webp(SRC / f"{name}.jpg", OUT / f"{name}.webp", 1024)
     build_og(OUT / "og-bangwid.jpg")

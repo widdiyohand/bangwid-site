@@ -117,3 +117,9 @@ def test_four_steps(soup):
 
 def test_footer_copyright_is_short(soup):
     assert soup.select_one("footer .copy").get_text(strip=True) == "© 2026 Bangwid"
+
+
+def test_profile_alt_text_has_no_blue_background(soup):
+    alts = [img["alt"] for img in soup.select('img[src="assets/bangwid-profil.webp"]')]
+    assert len(alts) == 2
+    assert not any("latar biru" in a for a in alts), alts

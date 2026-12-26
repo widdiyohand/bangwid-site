@@ -24,6 +24,13 @@ pip install pillow
 python3 tools/build_assets.py
 ```
 
+Foto profil di website memakai versi tanpa latar, `source/bangwid-profil-cutout.png`, yang dibuat dari foto asli `source/bangwid-profil.jpg`. Kalau foto aslinya diganti, buat ulang versi tanpa latarnya dulu:
+
+```bash
+pip install "rembg[cpu]"
+python3 tools/cutout_profile.py
+```
+
 Huruf untuk gambar pratinjau diambil dari `/usr/share/fonts/opentype/inter`. Ubah `FONTS` di skrip kalau letaknya berbeda di komputermu.
 
 ## Menjalankan tes

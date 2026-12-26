@@ -83,3 +83,17 @@ def test_anchor_jump_clears_sticky_header(browser_page):
             sec,
         )
         assert gap >= 8, f"#{sec} heading sits {gap}px from the header"
+
+
+def test_photo_backgrounds_match_site_colours(browser_page):
+    import io
+    from PIL import Image, ImageStat
+    page = browser_page
+    for sel in [".tile-photo", ".about img"]:
+        el = page.locator(sel).first
+        el.evaluate("e => e.scrollIntoView({block: 'center'})")
+        page.wait_for_timeout(100)
+        im = Image.open(io.BytesIO(el.screenshot())).convert("RGB")
+        box = (int(im.width * 0.08), int(im.height * 0.06), int(im.width * 0.18), int(im.height * 0.14))
+        r, g, b = ImageStat.Stat(im.crop(box)).mean
+        assert b - g < 40, f"{sel} corner is blue: {(r, g, b)}"

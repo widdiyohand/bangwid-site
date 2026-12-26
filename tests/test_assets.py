@@ -37,3 +37,22 @@ def test_favicon_svg():
     assert root.tag.endswith("svg")
     assert root.get("viewBox")
     assert "BW" in "".join(root.itertext())
+
+
+def mean_rgb(im, box):
+    from PIL import ImageStat
+    return ImageStat.Stat(im.convert("RGB").crop(box)).mean
+
+
+def test_profile_photo_has_no_background():
+    with Image.open(ASSETS / "bangwid-profil.webp") as im:
+        assert im.mode == "RGBA"
+        alpha = im.getchannel("A")
+        assert alpha.getpixel((10, 10)) == 0 and alpha.getpixel((im.width - 10, 10)) == 0
+        assert alpha.getpixel((im.width // 2, im.height // 3)) == 255
+
+
+def test_og_photo_panel_is_not_blue():
+    with Image.open(ASSETS / "og-bangwid.jpg") as im:
+        r, g, b = mean_rgb(im, (810, 90, 860, 140))
+    assert b - g < 40, (r, g, b)

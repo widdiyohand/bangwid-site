@@ -28,6 +28,7 @@
 :root{
   --deep:#04202B; --bg:#0B3240; --alt:#072A36; --card:#12404F; --card2:#0E3644;
   --cream:#EDF3DE; --aqua:#9FD6DC; --muted:#B8CDD3; --soft:#CFDDDF; --ink2:#36515A;
+  --photo-bg:radial-gradient(120% 85% at 50% 22%,#4A93A1 0%,#1E5468 48%,#0B3240 100%);
   --line:rgba(237,243,222,.14); --line2:rgba(237,243,222,.35);
   --display:'Bricolage Grotesque',system-ui,sans-serif; --serif:'Instrument Serif',Georgia,serif;
   --mono:'JetBrains Mono',ui-monospace,monospace;
@@ -77,7 +78,7 @@ a{color:var(--aqua)} a:hover{color:var(--cream)}
 .lead{margin:0;max-width:560px;font-size:18px;line-height:1.6;color:var(--muted)}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
 .side{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:20px}
-.tile-photo{position:relative;height:330px;overflow:hidden;background:#0A3FB0}
+.tile-photo{position:relative;height:330px;overflow:hidden;background:var(--photo-bg)}
 .tile-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
 .photo-card{position:absolute;left:14px;right:14px;bottom:14px;background:var(--cream);border-radius:18px;padding:12px 16px;color:var(--deep)}
 .photo-card p{margin:0}
@@ -160,7 +161,7 @@ a{color:var(--aqua)} a:hover{color:var(--cream)}
 
 /* Tentang */
 .about{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
-.about img{flex:0 1 380px;min-width:0;width:100%;max-width:380px;aspect-ratio:4/5;object-fit:cover;border-radius:28px}
+.about img{flex:0 1 380px;min-width:0;width:100%;max-width:380px;aspect-ratio:4/5;object-fit:cover;border-radius:28px;background:var(--photo-bg)}
 .about .text{flex:1 1 420px;display:flex;flex-direction:column;gap:16px}
 .about .text p{margin:0;font-size:18px;line-height:1.7;color:var(--soft)}
 .about .h2{margin:0}
@@ -216,7 +217,7 @@ a{color:var(--aqua)} a:hover{color:var(--cream)}
     </div>
     <div class="side">
       <div class="tile tile-photo">
-        <img src="assets/bangwid-profil.webp" width="900" height="1140" alt="Widdi Yohand (Bangwid) berjas hitam, duduk di kursi bar di depan latar biru" fetchpriority="high">
+        <img src="assets/bangwid-profil.webp" width="900" height="1140" alt="Widdi Yohand (Bangwid) berjas hitam, duduk di kursi bar" fetchpriority="high">
         <div class="photo-card">
           <p class="name">Halo, saya Bangwid</p>
           <p class="title">Widiyo Handono, S.Kom, A.Pr.Par.</p>
@@ -389,7 +390,7 @@ a{color:var(--aqua)} a:hover{color:var(--cream)}
 
 <section id="tentang" class="section section-alt">
   <div class="wrap about">
-    <img src="assets/bangwid-profil.webp" width="900" height="1140" loading="lazy" alt="Widdi Yohand (Bangwid) berjas hitam dan turtleneck, duduk di kursi bar di depan latar biru">
+    <img src="assets/bangwid-profil.webp" width="900" height="1140" loading="lazy" alt="Widdi Yohand (Bangwid) berjas hitam dan turtleneck, duduk di kursi bar">
     <div class="text">
       <p class="eyebrow">Tentang</p>
       <h2 class="h2">Halo, saya <span class="accent">Bangwid.</span></h2>
