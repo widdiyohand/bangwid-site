@@ -31,6 +31,13 @@ def test_guide_explains_moving_to_own_domain_later():
     assert "https://bangwid.pages.dev" in body and "Custom domains" in body
 
 
-def test_guide_explains_uploading_again_after_edits():
-    body = section("upload ulang")
-    assert "zip" in body.lower()
+def test_guide_connects_cloudflare_to_github():
+    body = section("Cloudflare ke GitHub")
+    for needed in ["Import an existing Git repository", "bangwid-site", "`bangwid`", "Build output directory", "main"]:
+        assert needed in body, needed
+
+
+def test_guide_explains_that_saved_changes_go_online():
+    body = section("menyimpan perubahan")
+    assert "Commit changes" in body and "Deployments" in body
+    assert "zip" not in GUIDE.lower()
