@@ -97,3 +97,17 @@ def test_photo_backgrounds_match_site_colours(browser_page):
         box = (int(im.width * 0.08), int(im.height * 0.06), int(im.width * 0.18), int(im.height * 0.14))
         r, g, b = ImageStat.Stat(im.crop(box)).mean
         assert b - g < 40, f"{sel} corner is blue: {(r, g, b)}"
+
+
+@pytest.mark.parametrize("browser_page", [{"width": 390}, {"width": 900}, {"width": 1280}], indirect=True)
+def test_hero_photo_head_is_not_cut_off(browser_page):
+    import io
+    from PIL import Image, ImageStat
+    page = browser_page
+    tile = page.locator(".tile-photo")
+    tile.evaluate("e => e.scrollIntoView({block: 'center'})")
+    page.wait_for_timeout(100)
+    im = Image.open(io.BytesIO(tile.screenshot())).convert("L")
+    band = im.crop((int(im.width * 0.3), 3, int(im.width * 0.7), 10))
+    darkest = ImageStat.Stat(band).extrema[0][0]
+    assert darkest > 45, f"hair or suit touches the top edge of the photo tile (darkest {darkest})"
