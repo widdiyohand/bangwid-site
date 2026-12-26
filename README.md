@@ -2,7 +2,7 @@
 
 Website satu halaman untuk jasa pembuatan website dan landing page Bangwid (Widdi Yohand).
 
-Alamat sementara: https://bangwid.pages.dev
+Alamat website: https://bangwid.pages.dev
 
 ## Isi repo
 
